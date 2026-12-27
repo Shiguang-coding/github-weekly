@@ -1,0 +1,194 @@
+[
+  {
+    "updated": "2026-12-27",
+    "range": "12月20日 – 12月27日",
+    "projects": [
+      {
+        "rank": 1,
+        "repo": "google/GNM",
+        "name": "GNM",
+        "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "gain": 7764,
+        "total": 10290,
+        "lang": "Python"
+      },
+      {
+        "rank": 2,
+        "repo": "Leonxlnx/cinetic",
+        "name": "cinetic",
+        "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "gain": 8807,
+        "total": 13888,
+        "lang": "TypeScript"
+      },
+      {
+        "rank": 3,
+        "repo": "kalil0321/reverse-api-engineer",
+        "name": "reverse-api-engineer",
+        "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "gain": 6164,
+        "total": 13289,
+        "lang": "Python"
+      },
+      {
+        "rank": 4,
+        "repo": "deepseek-ai/3FS",
+        "name": "3FS",
+        "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "gain": 2021,
+        "total": 12912,
+        "lang": "C++"
+      },
+      {
+        "rank": 5,
+        "repo": "fastrepl/anarlog",
+        "name": "anarlog",
+        "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+        "gain": 3827,
+        "total": 14726,
+        "lang": "Rust"
+      },
+      {
+        "rank": 6,
+        "repo": "NVIDIA/garak",
+        "name": "garak",
+        "desc": "the LLM vulnerability scanner",
+        "gain": 2811,
+        "total": 13406,
+        "lang": "Python"
+      },
+      {
+        "rank": 7,
+        "repo": "HKUDS/Vibe-Trading",
+        "name": "Vibe-Trading",
+        "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "gain": 3586,
+        "total": 44050,
+        "lang": "Python"
+      },
+      {
+        "rank": 8,
+        "repo": "sickn33/agentic-awesome-skills",
+        "name": "agentic-awesome-skills",
+        "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "gain": 3392,
+        "total": 55273,
+        "lang": "Python"
+      },
+      {
+        "rank": 9,
+        "repo": "Thysrael/Horizon",
+        "name": "Horizon",
+        "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+        "gain": 2691,
+        "total": 20001,
+        "lang": "Python"
+      },
+      {
+        "rank": 10,
+        "repo": "immich-app/immich",
+        "name": "immich",
+        "desc": "High performance self-hosted photo and video management solution.",
+        "gain": 2331,
+        "total": 124347,
+        "lang": "TypeScript"
+      }
+    ]
+  },
+  {
+    "updated": "2026-12-26",
+    "range": "12月19日 – 12月26日",
+    "projects": [
+      {
+        "rank": 1,
+        "repo": "google/GNM",
+        "name": "GNM",
+        "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "gain": 7764,
+        "total": 10290,
+        "lang": "Python"
+      },
+      {
+        "rank": 2,
+        "repo": "Leonxlnx/cinetic",
+        "name": "cinetic",
+        "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "gain": 8807,
+        "total": 13888,
+        "lang": "TypeScript"
+      },
+      {
+        "rank": 3,
+        "repo": "kalil0321/reverse-api-engineer",
+        "name": "reverse-api-engineer",
+        "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "gain": 6164,
+        "total": 13289,
+        "lang": "Python"
+      },
+      {
+        "rank": 4,
+        "repo": "deepseek-ai/3FS",
+        "name": "3FS",
+        "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "gain": 2021,
+        "total": 12912,
+        "lang": "C++"
+      },
+      {
+        "rank": 5,
+        "repo": "fastrepl/anarlog",
+        "name": "anarlog",
+        "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+        "gain": 3827,
+        "total": 14726,
+        "lang": "Rust"
+      },
+      {
+        "rank": 6,
+        "repo": "NVIDIA/garak",
+        "name": "garak",
+        "desc": "the LLM vulnerability scanner",
+        "gain": 2811,
+        "total": 13406,
+        "lang": "Python"
+      },
+      {
+        "rank": 7,
+        "repo": "HKUDS/Vibe-Trading",
+        "name": "Vibe-Trading",
+        "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "gain": 3586,
+        "total": 44050,
+        "lang": "Python"
+      },
+      {
+        "rank": 8,
+        "repo": "sickn33/agentic-awesome-skills",
+        "name": "agentic-awesome-skills",
+        "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "gain": 3392,
+        "total": 55273,
+        "lang": "Python"
+      },
+      {
+        "rank": 9,
+        "repo": "Thysrael/Horizon",
+        "name": "Horizon",
+        "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+        "gain": 2691,
+        "total": 20001,
+        "lang": "Python"
+      },
+      {
+        "rank": 10,
+        "repo": "immich-app/immich",
+        "name": "immich",
+        "desc": "High performance self-hosted photo and video management solution.",
+        "gain": 2331,
+        "total": 124347,
+        "lang": "TypeScript"
+      }
+    ]
+  }
+]

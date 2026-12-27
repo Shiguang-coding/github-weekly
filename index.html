@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 开源周报 · 本周涨星榜</title>
+<meta name="description" content="每周盘点 GitHub 涨星最快的开源项目。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23111'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white'>★</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="masthead">
+  <div class="brand"><span class="mark">★</span> GitHub 开源周报</div>
+  <div class="issue" id="issue">本周涨星榜</div>
+</header>
+<main>
+  <section class="hero">
+    <p class="kicker">WEEKLY TRENDING · <span id="range"></span></p>
+    <h1>GitHub 上周<br><em>涨星超猛</em>的项目</h1>
+    <p class="lede">这一周，智能体工具全面爆发。下面是涨星最快的开源项目，点任意一张卡片直达仓库。</p>
+    <div class="stats"><div><b id="stat-total">—</b><span>本周新增 Star</span></div><div><b id="stat-top">—</b><span>单项目最高涨星</span></div><div><b id="stat-date">—</b><span>数据更新</span></div></div>
+  </section>
+  <nav class="tabs"><button id="tab-current" class="on">本期榜单</button><button id="tab-archive">往期归档</button></nav>
+  <section id="archive" hidden></section>
+  <section id="list" class="list" aria-live="polite"></section>
+  <section id="detail" hidden></section>
+  <footer>数据来自 GitHub Trending（weekly），每周五自动更新。涨星数为近 7 天净增。<br>© <span id="year"></span> GitHub 开源周报</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
