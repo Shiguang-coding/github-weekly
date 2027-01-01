@@ -1,96 +1,96 @@
 {
-  "updated": "2026-12-27",
-  "range": "12月20日 – 12月27日",
+  "updated": "2027-01-01",
+  "range": "12月25日 – 1月1日",
   "projects": [
     {
       "rank": 1,
-      "repo": "google/GNM",
-      "name": "GNM",
-      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "gain": 7764,
-      "total": 10290,
+      "repo": "0x0funky/agent-sprite-forge",
+      "name": "agent-sprite-forge",
+      "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+      "gain": 8531,
+      "total": 16562,
       "lang": "Python"
     },
     {
       "rank": 2,
-      "repo": "Leonxlnx/cinetic",
-      "name": "cinetic",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "gain": 8807,
-      "total": 13888,
-      "lang": "TypeScript"
+      "repo": "Thysrael/Horizon",
+      "name": "Horizon",
+      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "gain": 8402,
+      "total": 25210,
+      "lang": "Python"
     },
     {
       "rank": 3,
-      "repo": "kalil0321/reverse-api-engineer",
-      "name": "reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "gain": 6164,
-      "total": 13289,
+      "repo": "opendatalab/MinerU",
+      "name": "MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "gain": 4706,
+      "total": 90952,
       "lang": "Python"
     },
     {
       "rank": 4,
-      "repo": "deepseek-ai/3FS",
-      "name": "3FS",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "gain": 2021,
-      "total": 12912,
-      "lang": "C++"
+      "repo": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "gain": 7424,
+      "total": 18078,
+      "lang": "Python"
     },
     {
       "rank": 5,
-      "repo": "fastrepl/anarlog",
-      "name": "anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "gain": 3827,
-      "total": 14726,
-      "lang": "Rust"
+      "repo": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "gain": 9499,
+      "total": 33842,
+      "lang": "Python"
     },
     {
       "rank": 6,
-      "repo": "NVIDIA/garak",
-      "name": "garak",
-      "desc": "the LLM vulnerability scanner",
-      "gain": 2811,
-      "total": 13406,
+      "repo": "Panniantong/Agent-Reach",
+      "name": "Agent-Reach",
+      "desc": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "gain": 8475,
+      "total": 132101,
       "lang": "Python"
     },
     {
       "rank": 7,
-      "repo": "HKUDS/Vibe-Trading",
-      "name": "Vibe-Trading",
-      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "gain": 3586,
-      "total": 44050,
-      "lang": "Python"
+      "repo": "anhao/ai-pose-gallery-zh",
+      "name": "ai-pose-gallery-zh",
+      "desc": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+      "gain": 2643,
+      "total": 13959,
+      "lang": "TypeScript"
     },
     {
       "rank": 8,
-      "repo": "sickn33/agentic-awesome-skills",
-      "name": "agentic-awesome-skills",
-      "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "gain": 3392,
-      "total": 55273,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "gain": 8164,
+      "total": 177822,
       "lang": "Python"
     },
     {
       "rank": 9,
-      "repo": "Thysrael/Horizon",
-      "name": "Horizon",
-      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
-      "gain": 2691,
-      "total": 20001,
-      "lang": "Python"
+      "repo": "shinyobjectz/raea",
+      "name": "raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "gain": 2488,
+      "total": 10192,
+      "lang": "TypeScript"
     },
     {
       "rank": 10,
-      "repo": "immich-app/immich",
-      "name": "immich",
-      "desc": "High performance self-hosted photo and video management solution.",
-      "gain": 2331,
-      "total": 124347,
-      "lang": "TypeScript"
+      "repo": "sergebulaev/linkedin-skills",
+      "name": "linkedin-skills",
+      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "gain": 2947,
+      "total": 9907,
+      "lang": "Python"
     }
   ]
 }
